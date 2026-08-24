@@ -1,0 +1,27 @@
+# Logs
+*.log
+log/
+
+# Temporales
+tmp/
+temp/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# IDEs
+.idea/
+.vscode/
+
+# Archivos de respaldo
+*.bak
+*.tmp
+
+#omitir carpet migracion
+migracion
+
+#Conf environmenT
+environments/environment-desa.json
+environments/environment-test.json
+environments/environment-prod.json

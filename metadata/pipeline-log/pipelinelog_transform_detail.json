@@ -1,0 +1,16 @@
+{
+  "virtualPath": "",
+  "pipelinesToLog": [
+    {
+      "pipelineToLogFilename": "${PROJECT_HOME}/pipelines/pipeline_modelo_ventas.hpl"
+    }
+  ],
+  "loggingParentsOnly": false,
+  "name": "pipelinelog_transform_detail",
+  "intervalInSeconds": "30",
+  "executingPeriodically": false,
+  "pipelineFilename": "${PROJECT_HOME}/../proyecto_base/pipelines/pipeline_logging_transform_detail.hpl",
+  "executingAtEnd": true,
+  "enabled": false,
+  "executingAtStart": true
+}
